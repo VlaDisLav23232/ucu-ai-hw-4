@@ -1,0 +1,11 @@
+data/
+outputs/
+.ipynb_checkpoints/
+__pycache__/
+# secrets
+.env
+# rules
+COMPETITION.md
+ft_merged/
+.ftenv/
+logs/
