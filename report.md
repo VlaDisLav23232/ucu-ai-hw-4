@@ -5,6 +5,8 @@ course: Artificial Intelligence · UCU
 date: 2026-12-13
 ---
 
+**Fine-tuned model (LoRA adapter with model card):** [VladyslavSh/MamayLM-Gemma-3-4B-IT-v1.0-uk-school-math-lora](https://huggingface.co/VladyslavSh/MamayLM-Gemma-3-4B-IT-v1.0-uk-school-math-lora)
+
 ## 1. Task
 
 The goal is to make a small open language model solve grade-5 math word problems written in Ukrainian and to predict
